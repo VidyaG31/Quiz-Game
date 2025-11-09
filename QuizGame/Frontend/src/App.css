@@ -1,0 +1,140 @@
+body {
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  animation: bgMove 8s ease infinite alternate;
+}
+
+@keyframes bgMove {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+.App {
+  text-align: center;
+  color: #333;
+  width: 100%;
+}
+
+.join-div, .quiz-div, .winner-screen {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 520px;
+  margin: auto;
+}
+
+.title {
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 700;
+}
+
+input {
+  width: 80%;
+  padding: 10px;
+  margin: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+  font-size: 16px;
+}
+
+.join-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.join-btn:hover {
+  background-color: #45a049;
+  transform: scale(1.05);
+}
+
+.options-list {
+  list-style: none;
+  padding: 0;
+}
+
+.options {
+  width: 90%;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.options:hover {
+  background-color: #e0e0e0;
+  transform: scale(1.03);
+}
+
+.options.selected {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.timer {
+  position: relative;
+  background: #eee;
+  height: 18px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.timer-text {
+  position: absolute;
+  top: -25px;
+  left: 0;
+  font-weight: 600;
+  color: #ff5555;
+}
+
+.progress-bar {
+  background-color: #4CAF50;
+  height: 100%;
+  transition: width 1s linear;
+}
+
+.leaderboard {
+  margin-top: 20px;
+  background: #f9f9f9;
+  border-radius: 12px;
+  padding: 15px;
+}
+
+.leaderboard-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.rank {
+  font-weight: bold;
+  color: #4CAF50;
+}
+
+.options.correct {
+  background-color: #4CAF50 !important;
+  color: white !important;
+}
+
